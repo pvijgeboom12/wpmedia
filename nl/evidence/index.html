@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evidence: check of een uitspraak klopt | Waterproofmedia</title>
+<meta name="description" content="Check of een uitspraak klopt. Plak een zin, link of tekst en bekijk het oordeel met bronnen. Evidence door Waterproofmedia.">
+<link rel="canonical" href="https://waterproofmedia.com/nl/evidence/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Waterproofmedia">
+<meta property="og:title" content="Evidence: check of een uitspraak klopt | Waterproofmedia">
+<meta property="og:description" content="Check of een uitspraak klopt. Plak een zin, link of tekst en bekijk het oordeel met bronnen.">
+<meta property="og:url" content="https://waterproofmedia.com/nl/evidence/">
+<meta property="og:image" content="https://waterproofmedia.com/assets/img/Codex-afbeelding-23-sep-2026-13_37_38.webp">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf8f3">
+<link rel="icon" href="/assets/img/cropped-Waterproof-Media-icon-32x32.gif" sizes="32x32">
+<link rel="stylesheet" href="evidence.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./">Evidence <span class="brand-by">door Waterproofmedia</span></a>
+  <span class="quota">Nog 3 checks vandaag</span>
+</header>
+
+<main class="page" id="main">
+  <div id="errorSlot"></div>
+
+  <section class="view" id="view-invoer">
+    <h1>Klopt het wat er staat?</h1>
+    <p class="intro">Check of een uitspraak klopt. Plak een zin, link of tekst en bekijk het oordeel met bronnen.</p>
+
+    <form id="checkForm" novalidate>
+      <fieldset class="mode-switch">
+        <legend class="visually-hidden">Soort invoer</legend>
+        <label>
+          <input type="radio" name="mode" value="uitspraak" checked>
+          <span>Uitspraak</span>
+        </label>
+        <label>
+          <input type="radio" name="mode" value="link">
+          <span>Link</span>
+        </label>
+        <label>
+          <input type="radio" name="mode" value="tekst">
+          <span>Tekst</span>
+        </label>
+      </fieldset>
+
+      <label class="visually-hidden" for="checkInput">Je uitspraak, link of tekst</label>
+      <textarea class="check-input" id="checkInput" rows="4"
+        placeholder="Bijvoorbeeld: koffie drinken droogt je lichaam uit."></textarea>
+      <p class="hint" id="inputHint">Eén zin of één cijfer werkt het best</p>
+
+      <button class="btn btn-primary" id="checkSubmit" type="submit">Check deze uitspraak</button>
+
+      <div class="examples">
+        <span>Probeer:</span>
+        <button class="chip" type="button" data-fill="Koffie drinken droogt je lichaam uit.">Koffie drinken droogt je lichaam uit.</button>
+        <button class="chip" type="button" data-fill="Elektrische auto’s stoten niets uit.">Elektrische auto’s stoten niets uit.</button>
+        <button class="chip" type="button" data-fill="Een vierdaagse werkweek maakt mensen productiever.">Een vierdaagse werkweek maakt mensen productiever.</button>
+      </div>
+    </form>
+
+    <p class="small-print">Je hebt 3 gratis checks per dag. Je tekst gaat naar de AI-modellen van Anthropic, OpenAI en Google. Stuur dus geen vertrouwelijke informatie.</p>
+
+    <div class="trust">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        <h3>Bronnen zichtbaar</h3>
+        <p>Je ziet welke bronnen we vonden en wat ze zeggen.</p>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4.9c0 1.9-2.7 2.3-2.7 3.9"/><path d="M12 17.2h.01"/></svg>
+        <h3>Onzekerheid benoemd</h3>
+        <p>Wat we niet weten, staat er ook bij.</p>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H8l-4 3V6a1 1 0 0 1 1-1z"/><path d="M18 9h2a1 1 0 0 1 1 1v10l-3.5-2.5H12a1 1 0 0 1-1-1V15"/></svg>
+        <h3>AI’s controleren elkaar</h3>
+        <p>Twee AI’s oordelen apart. Zijn ze het oneens, dan kijkt een derde mee.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-analyse" hidden>
+    <h1>We zoeken het voor je uit</h1>
+    <p class="intro">Dit duurt meestal één tot twee minuten. Je kunt dit venster sluiten: de uitkomst blijft onder deze link staan.</p>
+
+    <ol class="steps" aria-live="polite">
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"></span>
+        <div class="step-body">
+          <p class="step-title">Uitspraak gelezen.</p>
+          <p class="step-detail">1 uitspraak: “Koffie drinken droogt je lichaam uit.”</p>
+        </div>
+        <span class="step-time">0:02</span>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"></span>
+        <div class="step-body">
+          <p class="step-title">Bronnen zoeken.</p>
+          <p class="step-detail">8 bronnen gevonden. Alle AI’s krijgen dezelfde bronnen.</p>
+        </div>
+        <span class="step-time">0:09</span>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"></span>
+        <div class="step-body">
+          <p class="step-title">Twee AI’s oordelen apart.</p>
+          <p class="step-detail">Claude en GPT zien elkaars antwoord nog niet.</p>
+          <p class="step-result">Claude: klopt deels. GPT: klopt niet.</p>
+        </div>
+        <span class="step-time">0:31</span>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"></span>
+        <div class="step-body">
+          <p class="step-title">Ze lezen elkaars oordeel.</p>
+          <p class="step-detail">Van mening veranderen mag alleen door bewijs.</p>
+          <p class="step-result">Claude: klopt deels. GPT: klopt niet.</p>
+        </div>
+        <span class="step-time">0:52</span>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"></span>
+        <div class="step-body">
+          <p class="step-title">Een derde AI kijkt mee.</p>
+          <p class="step-detail">Claude en GPT zijn het niet eens. Gemini weegt de bronnen opnieuw.</p>
+          <p class="step-result">Gemini: klopt deels.</p>
+        </div>
+        <span class="step-time">1:10</span>
+      </li>
+      <li class="step">
+        <span class="step-icon" aria-hidden="true"></span>
+        <div class="step-body">
+          <p class="step-title">Uitkomst klaar.</p>
+          <p class="step-detail">Klopt deels, zekerheid middel.</p>
+        </div>
+        <span class="step-time">1:14</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="view" id="view-uitkomst" hidden>
+    <p class="statement">“Koffie drinken droogt je lichaam uit.”</p>
+
+    <p class="verdict-block"><span class="verdict verdict-deels verdict-lg">Klopt deels</span></p>
+
+    <p class="explanation">Koffie laat je wat vaker plassen. Maar bij gewone hoeveelheden houd je netto toch vocht over. Uitdroging door een paar koppen per dag is niet aangetoond.</p>
+
+    <div class="confidence">
+      <p class="confidence-main"><span class="confidence-label">Zekerheid</span> <strong>Middel</strong></p>
+      <p class="confidence-note">Er zijn bruikbare studies, maar ze zijn klein en gaan niet over alle situaties.</p>
+      <p class="meta-line">Gecheckt: <span id="checkDate"></span> · 8 bronnen bekeken</p>
+    </div>
+
+    <p class="no-print"><button class="btn btn-secondary" id="mailScroll" type="button">Mail mij dit verslag</button></p>
+
+    <article class="main-source">
+      <span class="source-tag">Belangrijkste</span>
+      <h2 class="source-title">Gecontroleerde studie bij vaste koffiedrinkers</h2>
+      <p class="source-meta">Wetenschappelijk tijdschrift · 2014</p>
+      <blockquote class="source-quote">“Bij vier koppen koffie per dag was de vochtbalans gelijk aan die bij vier glazen water.”</blockquote>
+      <p class="source-why">Waarom deze bron: hij meet precies waar de uitspraak over gaat, bij gewone koffiedrinkers.</p>
+      <a class="source-link" href="https://voorbeeld.nl/gecontroleerde-studie-koffie-vocht">Open bron</a>
+    </article>
+
+    <section aria-labelledby="bronnen-titel">
+      <h2 class="section-title" id="bronnen-titel">Alle bronnen</h2>
+      <p class="section-sub">8 bronnen, ingedeeld door de AI’s. Lees ze zelf na via de links.</p>
+
+      <div class="source-groups">
+        <section class="source-group group-steunt" aria-labelledby="groep-steunt">
+          <h3 class="group-head" id="groep-steunt"><span>Steunt de uitspraak</span> <span class="group-count">2</span></h3>
+          <div class="sources">
+            <article class="source">
+              <h4 class="source-title">Onderzoek naar veel cafeïne in één keer</h4>
+              <p class="source-meta">Wetenschappelijk tijdschrift · 2011</p>
+              <blockquote class="source-quote">“Bij een hoge dosis plassen proefpersonen meer.”</blockquote>
+              <p class="source-why">Waarom: Steunt de uitspraak, maar alleen bij veel cafeïne.</p>
+              <a class="source-link" href="https://voorbeeld.nl/onderzoek-cafeine-hoge-dosis">Open bron</a>
+            </article>
+            <article class="source">
+              <h4 class="source-title">Artikel over koffie en gezondheid</h4>
+              <p class="source-meta">Nieuwssite · 2022</p>
+              <blockquote class="source-quote">“Herhaalt dat koffie vocht onttrekt.”</blockquote>
+              <p class="source-why">Waarom: Noemt geen bron. Telt licht mee.</p>
+              <a class="source-link" href="https://voorbeeld.nl/artikel-koffie-gezondheid">Open bron</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="source-group group-tegen" aria-labelledby="groep-tegen">
+          <h3 class="group-head" id="groep-tegen"><span>Spreekt de uitspraak tegen</span> <span class="group-count">3</span></h3>
+          <div class="sources">
+            <article class="source">
+              <span class="source-tag">Belangrijkste</span>
+              <h4 class="source-title">Gecontroleerde studie bij vaste koffiedrinkers</h4>
+              <p class="source-meta">Wetenschappelijk tijdschrift · 2014</p>
+              <blockquote class="source-quote">“Geen verschil in vochtbalans tussen koffie en water bij gewone hoeveelheden.”</blockquote>
+              <p class="source-why">Waarom: Meet precies waar de uitspraak over gaat.</p>
+              <a class="source-link" href="https://voorbeeld.nl/gecontroleerde-studie-koffie-vocht">Open bron</a>
+            </article>
+            <article class="source">
+              <h4 class="source-title">Overzicht van studies naar cafeïne en vocht</h4>
+              <p class="source-meta">Overzichtsstudie · 2003</p>
+              <blockquote class="source-quote">“Het plaseffect wordt kleiner als je vaker koffie drinkt.”</blockquote>
+              <p class="source-why">Waarom: Vat veel kleinere studies samen.</p>
+              <a class="source-link" href="https://voorbeeld.nl/overzichtsstudie-cafeine-vocht">Open bron</a>
+            </article>
+            <article class="source">
+              <h4 class="source-title">Advies over drinken</h4>
+              <p class="source-meta">Gezondheidsinstantie · 2023</p>
+              <blockquote class="source-quote">“Koffie en thee tellen mee voor je vochtinname.”</blockquote>
+              <p class="source-why">Waarom: Officieel advies voor het publiek.</p>
+              <a class="source-link" href="https://voorbeeld.nl/advies-drinken">Open bron</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="source-group group-context" aria-labelledby="groep-context">
+          <h3 class="group-head" id="groep-context"><span>Geeft context</span> <span class="group-count">3</span></h3>
+          <div class="sources">
+            <article class="source">
+              <h4 class="source-title">Naslagartikel over cafeïne</h4>
+              <p class="source-meta">Encyclopedie · 2024</p>
+              <blockquote class="source-quote">“Beschrijft hoe cafeïne de nieren beïnvloedt.”</blockquote>
+              <p class="source-why">Waarom: Legt het mechanisme uit, zonder oordeel.</p>
+              <a class="source-link" href="https://voorbeeld.nl/naslagartikel-cafeine">Open bron</a>
+            </article>
+            <article class="source">
+              <h4 class="source-title">Richtlijn sportvoeding</h4>
+              <p class="source-meta">Beroepsvereniging · 2021</p>
+              <blockquote class="source-quote">“Matige cafeïne voor het sporten geeft geen vochttekort.”</blockquote>
+              <p class="source-why">Waarom: Gaat over sporters, een smallere groep.</p>
+              <a class="source-link" href="https://voorbeeld.nl/richtlijn-sportvoeding">Open bron</a>
+            </article>
+            <article class="source">
+              <h4 class="source-title">Blog over afvallen</h4>
+              <p class="source-meta">Blog · 2023</p>
+              <blockquote class="source-quote">“Raadt aan bij elke koffie een glas water te drinken.”</blockquote>
+              <p class="source-why">Waarom: Advies, geen onderzoek.</p>
+              <a class="source-link" href="https://voorbeeld.nl/blog-afvallen">Open bron</a>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="uncertain" aria-labelledby="onzeker-titel">
+      <h2 class="section-title" id="onzeker-titel">Wat we niet zeker weten</h2>
+      <ul>
+        <li>Bij mensen die zelden koffie drinken, of bij heel veel cafeïne in één keer, kan het effect groter zijn.</li>
+        <li>De meeste studies zijn klein en kort. Over jaren koffie drinken weten we minder.</li>
+        <li>Wat “uitdrogen” betekent, verschilt per bron. Wij gaan uit van een tekort aan vocht in het lichaam.</li>
+      </ul>
+    </section>
+
+    <details class="verdict-explainer">
+      <summary>Hoe kwamen we tot dit oordeel?</summary>
+      <div class="verdict-explainer-body">
+        <ul class="ai-rows">
+          <li>
+            <span class="ai-name">Claude:</span>
+            <span class="verdict verdict-deels">Klopt deels</span>
+            <span class="ai-arrow" aria-hidden="true">→</span>
+            <span class="verdict verdict-deels">Klopt deels</span>
+          </li>
+          <li>
+            <span class="ai-name">GPT:</span>
+            <span class="verdict verdict-niet">Klopt niet</span>
+            <span class="ai-arrow" aria-hidden="true">→</span>
+            <span class="verdict verdict-niet">Klopt niet</span>
+          </li>
+          <li>
+            <span class="ai-name">Gemini:</span>
+            <span class="ai-arrow" aria-hidden="true">→</span>
+            <span class="verdict verdict-deels">Klopt deels</span>
+          </li>
+        </ul>
+        <p>De AI’s waren het niet eens. Een derde AI heeft meegekeken en de bronnen opnieuw gewogen. Die koos voor “klopt deels”, vooral door de studie bij vaste koffiedrinkers.</p>
+        <p>Alle AI’s lazen dezelfde bronnen. Van mening veranderen mocht alleen door bewijs, niet omdat een ander iets anders vond. Ook drie AI’s kunnen zich vergissen: lees daarom de bronnen zelf na.</p>
+      </div>
+    </details>
+
+    <div class="actions no-print">
+      <button class="btn btn-secondary" id="copySummary" type="button">Kopieer samenvatting</button>
+      <button class="btn btn-secondary" id="copyLink" type="button">Kopieer link</button>
+      <button class="btn btn-secondary" id="downloadPdf" type="button">Download als PDF</button>
+      <a class="btn btn-secondary" href="./" id="nieuweCheck">Nieuwe check</a>
+    </div>
+    <p class="actions-note no-print">Iedereen met de link kan deze uitkomst zien. Je ingevoerde tekst staat er ook in.</p>
+
+    <section class="mail-form" id="mailverslag" aria-labelledby="mail-titel">
+      <h2 class="section-title" id="mail-titel">Ontvang dit verslag met alle bronnen en uitleg</h2>
+      <p class="section-sub">Handig om te bewaren of door te sturen. We sturen alleen dit verslag.</p>
+      <form id="mailForm">
+        <label class="visually-hidden" for="email">E-mailadres</label>
+        <input type="email" id="email" name="email" placeholder="naam@bedrijf.nl" required autocomplete="email">
+        <label class="checkbox">
+          <input type="checkbox" id="optin" name="optin">
+          <span>Ik wil meer weten over Evidence voor mijn team (niet verplicht)</span>
+        </label>
+        <button class="btn btn-primary" type="submit">Stuur verslag</button>
+      </form>
+    </section>
+  </section>
+
+  <section class="view" id="view-hele-tekst" hidden>
+    <h1>5 uitspraken gevonden in dit artikel</h1>
+    <p class="source-line">voorbeeldblog.nl/gezond-leven</p>
+
+    <ul class="count-row">
+      <li><span class="verdict verdict-klopt">1 Klopt</span></li>
+      <li><span class="verdict verdict-deels">2 Klopt deels</span></li>
+      <li><span class="verdict verdict-niet">1 Klopt niet</span></li>
+      <li><span class="verdict verdict-beoordelen">1 Niet te beoordelen</span></li>
+    </ul>
+
+    <ul class="statement-list">
+      <li class="statement-row">
+        <p class="statement-text">Koffie drinken droogt je lichaam uit.</p>
+        <div class="statement-meta">
+          <span class="verdict verdict-deels">Klopt deels</span>
+          <span class="agreement">Derde AI besliste</span>
+          <a class="bekijk-link js-nav" data-view="uitkomst" href="#uitkomst">Bekijk bronnen</a>
+        </div>
+      </li>
+      <li class="statement-row">
+        <p class="statement-text">Wortels eten verbetert je zicht.</p>
+        <div class="statement-meta">
+          <span class="verdict verdict-deels">Klopt deels</span>
+          <span class="agreement">Eens</span>
+          <a class="bekijk-link js-nav" data-view="uitkomst" href="#uitkomst">Bekijk bronnen</a>
+        </div>
+      </li>
+      <li class="statement-row">
+        <p class="statement-text">Je verliest de meeste warmte via je hoofd.</p>
+        <div class="statement-meta">
+          <span class="verdict verdict-niet">Klopt niet</span>
+          <span class="agreement">Eens</span>
+          <a class="bekijk-link js-nav" data-view="uitkomst" href="#uitkomst">Bekijk bronnen</a>
+        </div>
+      </li>
+      <li class="statement-row">
+        <p class="statement-text">Roken verhoogt de kans op longkanker.</p>
+        <div class="statement-meta">
+          <span class="verdict verdict-klopt">Klopt</span>
+          <span class="agreement">Eens</span>
+          <a class="bekijk-link js-nav" data-view="uitkomst" href="#uitkomst">Bekijk bronnen</a>
+        </div>
+      </li>
+      <li class="statement-row">
+        <p class="statement-text">Een vierdaagse werkweek maakt mensen productiever.</p>
+        <div class="statement-meta">
+          <span class="verdict verdict-beoordelen">Niet te beoordelen</span>
+          <span class="agreement">Derde AI besliste</span>
+          <a class="bekijk-link js-nav" data-view="uitkomst" href="#uitkomst">Bekijk bronnen</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<script src="evidence.js"></script>
+</body>
+</html>
