@@ -16,3 +16,7 @@ https://:project.:account.workers.dev/*
   X-Robots-Tag: noindex
 https://:version-:project.:account.workers.dev/*
   X-Robots-Tag: noindex
+
+# Evidence is een demo met voorbeelddata: niet indexeren (besluit Pieter 12 dec 2026)
+/nl/evidence/*
+  X-Robots-Tag: noindex, nofollow

@@ -35,7 +35,7 @@
       text: 'Morgen kun je weer. Meer checks nodig voor je team? Laat het ons weten.',
       button: 'Vraag meer checks aan',
       action: function () {
-        window.location.href = 'mailto:hallo@waterproofmedia.com?subject=Meer%20checks%20voor%20Evidence';
+        window.location.href = 'mailto:info@waterproofmedia.com?subject=Meer%20checks%20voor%20Evidence';
       }
     }
   };
@@ -194,10 +194,12 @@
   });
 
   var mailScroll = el('mailScroll');
-  mailScroll.addEventListener('click', function () {
-    el('mailverslag').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
-    el('email').focus({ preventScroll: true });
-  });
+  if (mailScroll) {
+    mailScroll.addEventListener('click', function () {
+      el('mailverslag').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+      el('email').focus({ preventScroll: true });
+    });
+  }
 
   var dateEl = el('checkDate');
   if (dateEl) {
